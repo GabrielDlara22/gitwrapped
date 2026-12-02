@@ -1,0 +1,14 @@
+{
+  "name": "gitwrapped",
+  "version": "1.0.0",
+  "description": "A retrospectiva do seu GitHub no estilo stories. Zero dependências.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["github", "wrapped", "stories", "vanilla-js", "canvas"]
+}

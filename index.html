@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>GitWrapped — sua retrospectiva do GitHub</title>
+  <meta name="description" content="Descubra sua personalidade dev, linguagens favoritas e horário de pico. A retrospectiva do seu GitHub, no estilo stories." />
+  <meta name="theme-color" content="#12062e" />
+  <meta property="og:title" content="GitWrapped — sua retrospectiva do GitHub" />
+  <meta property="og:description" content="Personalidade dev, linguagens, horário de pico e um card para compartilhar." />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <main id="home" class="home">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <div class="hero">
+      <img src="icon.svg" alt="" width="64" height="64" class="logo" />
+      <h1>Git<span>Wrapped</span></h1>
+      <p class="tagline">A retrospectiva do seu GitHub, no estilo stories.<br />Descubra sua <strong>personalidade dev</strong>.</p>
+      <form id="form" class="search" autocomplete="off">
+        <span class="at">@</span>
+        <input id="username" name="username" placeholder="seu-usuario-do-github" aria-label="Usuário do GitHub" spellcheck="false" autofocus />
+        <button type="submit" id="go">Gerar ✨</button>
+      </form>
+      <p class="error" id="error" role="alert"></p>
+      <button class="link" id="demo" type="button">ou veja um exemplo →</button>
+      <p class="privacy">Usa só dados públicos. Nada é enviado a nenhum servidor além do próprio GitHub.</p>
+    </div>
+  </main>
+
+  <section id="story" class="story" hidden aria-live="polite">
+    <div class="bars" id="bars"></div>
+    <button class="close" id="close" aria-label="Fechar">✕</button>
+    <div class="stage" id="stage"></div>
+    <button class="nav prev" id="prev" aria-label="Anterior"></button>
+    <button class="nav next" id="next" aria-label="Próximo"></button>
+  </section>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
